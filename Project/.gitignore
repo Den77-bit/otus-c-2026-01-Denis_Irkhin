@@ -1,0 +1,25 @@
+# Build files
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.a
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+bin/
+obj/

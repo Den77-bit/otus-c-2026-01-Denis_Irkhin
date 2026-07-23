@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build GTK",
+            "type": "shell",
+            "command": "gcc -g main.c -o com-terminal.exe $(pkg-config --cflags --libs gtk+-3.0)",
+            "options": {
+                "shell": {
+                    "executable": "C:\\msys64\\usr\\bin\\bash.exe",
+                    "args": [
+                        "-lc"
+                    ]
+                },
+                "env": {
+                    "MSYSTEM": "UCRT64",
+                    "CHERE_INVOKING": "1",
+                    "PATH": "/ucrt64/bin:/usr/bin"
+                },
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
