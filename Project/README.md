@@ -64,7 +64,7 @@ COM-Port-Terminal/
 
 ## Соберите проект:
 
-`gcc main.c -o com-terminal.exe pkg-config --cflags --libs gtk+-3.0`
+`set PATH=C:\msys64\ucrt64\bin;%PATH% for /f "delims=" %i in ('pkg-config --cflags --libs gtk+-3.0') do gcc main.c -o com-terminal.exe %i`
 
 ## Запуск
 
